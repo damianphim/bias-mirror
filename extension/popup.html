@@ -1,17 +1,25 @@
 <!doctype html>
-<html>
-<head>
-  <meta charset="utf-8" />
-  <style>body{font:14px system-ui;padding:12px;max-width:320px}</style>
-</head>
-<body>
-  <h3>Bias Mirror</h3>
-  <label>Group ID</label>
-  <input id="group" placeholder="e.g., CS-201-F25" style="width:100%"/>
-  <button id="save">Save</button>
-  <hr/>
-  <div id="last"></div>
-  <p style="color:#666">Tip: Set the Group ID once, then scan any syllabus/page.</p>
-  <script src="popup.js"></script>
-</body>
-</html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Bias Mirror</title>
+<link rel="stylesheet" href="dashboard/style.css">
+<body class="popup">
+<header><strong>Bias Mirror</strong><span id="mode"></span></header>
+<form id="settings">
+  <label for="group">Group ID</label>
+  <div class="row"><input id="group" required maxlength="80" pattern="[a-zA-Z0-9_\-]+" placeholder="CS-201-F25"><button>Save</button></div>
+</form>
+<label id="ai" hidden><input type="checkbox" id="useAI"> Send up to 15,000 characters to the group’s OpenAI service</label>
+<input hidden id="code" type="password" placeholder="AI access code" aria-label="AI access code">
+<button id="scan" disabled>Scan this page</button>
+<label class="file">Choose a PDF<input type="file" id="file" accept="application/pdf"></label>
+<p id="status" role="status"></p>
+<section id="last" hidden>
+  <small>Latest scan</small>
+  <h2 id="title"></h2>
+  <p id="geo"></p>
+  <p id="gender"></p>
+</section>
+<a id="link" target="_blank">Open group dashboard ↗</a>
+<script type="module" src="popup.js"></script>
+</body></html>

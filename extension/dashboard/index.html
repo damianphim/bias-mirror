@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bias Mirror · Group dashboard</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><strong>Bias Mirror</strong><span id="mode"></span></header>
+<main>
+<form><label for="group">Group ID</label>
+<div class="row"><input id="group" name="g" required maxlength="80" pattern="[a-zA-Z0-9_\-]+"><button>Refresh</button></div></form>
+<h1 id="title">Group dashboard</h1>
+<p id="meta" role="status"></p>
+<div id="charts"></div>
+<p>Each distinct text counts once per group. Scans sample the first 15,000 characters. Gender labels describe words in the text. Unknown means no clear signal.</p>
+</main>
+<script type="module" src="dashboard.js"></script>
+</body></html>

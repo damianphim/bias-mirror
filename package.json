@@ -1,48 +1,13 @@
 {
-  "manifest_version": 3,
-  "name": "Bias Mirror for Groups",
+  "name": "bias-mirror",
   "version": "0.1.0",
-  "permissions": [
-    "storage",
-    "scripting",
-    "activeTab"
-  ],
-  "host_permissions": [
-    "http://*/*",
-    "https://*/*",
-    "file://*/*"
-  ],
-  "background": {
-    "service_worker": "service_worker.js"
-  },
-  "action": {
-    "default_popup": "popup.html"
-  },
-  "content_scripts": [
-    {
-      "matches": [
-        "http://*/*",
-        "https://*/*",
-        "file://*/*"
-      ],
-      "js": [
-        "content.js"
-      ],
-      "run_at": "document_idle"
-    }
-  ],
-  "web_accessible_resources": [
-    {
-      "resources": [
-        "vendor/pdf.min.js",
-        "vendor/pdf.worker.min.js"
-      ],
-      "matches": [
-        "<all_urls>"
-      ]
-    }
-  ],
   "devDependencies": {
     "supabase": "^2.48.3"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "configure": "node --env-file=.env configure.js",
+    "test": "node --test"
   }
 }
