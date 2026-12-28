@@ -1,0 +1,27 @@
+* { box-sizing: border-box }
+body { margin: auto; max-width: 960px; padding: 24px; background: #f5f6f0; color: #193d39; font: 16px/1.5 system-ui }
+.popup { width: 350px; padding: 18px; font-size: 14px }
+header, .row { display: flex; align-items: center; justify-content: space-between; gap: 8px }
+header { border-bottom: 1px solid #c4d3cd; padding-bottom: 14px; margin-bottom: 20px }
+strong { font: bold 24px Georgia }
+#mode, small, label { font-weight: 600; font-size: 13px }
+form { max-width: 350px; margin-bottom: 14px }
+input, button, .file { font: inherit; border: 1px solid #94afa5; border-radius: 8px; padding: 9px 12px }
+input:not([type=checkbox]) { width: 100%; min-width: 0 }
+button, .file { background: #155a50; color: white; cursor: pointer; text-align: center; font-weight: 600 }
+button:hover { background: #093b35 }
+button:disabled { opacity: .55 }
+#scan, .file { width: 100%; margin-top: 10px }
+.file { display: block; position: relative; color: #155a50; background: white }
+#file { opacity: 0; position: absolute; inset: 0; cursor: pointer }
+.file:focus-within { outline: 2px solid }
+section { padding: 20px; background: white; border: 1px solid #d9e2dc; border-radius: 14px; margin-bottom: 16px }
+h1, h2, p { overflow-wrap: anywhere }
+h1 { font: 42px Georgia; margin-bottom: 0 }
+h2 { font-size: 18px; margin: 0 0 14px }
+p { color: #48655e; margin: 12px 0 }
+a { color: #155a50; font-weight: bold }
+#charts { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(320px, 100%),1fr)); gap: 16px; font-size: 14px }
+meter { width: 100%; height: 14px; margin-bottom: 12px }
+meter::-webkit-meter-optimum-value { background: #16776b }
+#charts section + section meter::-webkit-meter-optimum-value { background: #995535 }
